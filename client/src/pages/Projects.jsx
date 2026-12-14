@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useState } from "react";
 import ProjectForm from "./ProjectsForm";
 import "./PortfolioForms.css";
 
-const API_BASE = import.meta.env.VITE_API_URL || "http://127.0.0.1:3000";
+const API_BASE = import.meta.env.VITE_API_URL || "";
 
 const INITIAL_PROJECTS = [
   {

@@ -61,8 +61,12 @@ app.use('/api/users', userRoutes);
 
 require('./routes/auth.routes')(app);
 
-// Start Server
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
-});
+module.exports = app;
+
+// Start Server only when run directly (not imported by Vercel serverless entry)
+if (require.main === module) {
+  const PORT = process.env.PORT || 3000;
+  app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT}`);
+  });
+}

@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useState } from "react";
 import EducationForm from "./EducationForm"; // update path if saved in a different folder
 import "./PortfolioForms.css";
 
-const API_BASE = import.meta.env.VITE_API_URL || "http://127.0.0.1:3000";
+const API_BASE = import.meta.env.VITE_API_URL || "";
 
 function Education() {
   const [qualifications, setQualifications] = useState([]);
